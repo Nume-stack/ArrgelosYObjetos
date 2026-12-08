@@ -97,14 +97,30 @@ for (let i = 0; i <ropa.length; i++){
 } */
 
 // 6. Mostrar las prendas cuyo precio sea superior a $80.000.
+ 
+/* for (const prendas of ropa) {
+    if (prendas.precio > 80000) {
+        console.log(prendas.nombre);
+    }
+} */
 
 // 7. Contar cuántas prendas pertenecen a la categoría "Camisetas".
-
+/* for (const prendas of ropa) {
+    if (prendas.categoria === "Camisetas") {
+        console.log(prendas.nombre);
+    }
+} */
 // 8. Mostrar las prendas que sean de talla "M".
+/* for (const prendas of ropa) {
+    if (prendas.talla === "M") {
+        console.log(prendas.nombre);
+    }
+} */
 //----------------------------------------------------------
 // 9. Calcular el valor total del inventario.
 //    Para ello, multiplicar el precio de cada prenda por su stock
 //    y acumular los resultados.
+
 
 // 10. Calcular cuántas unidades hay disponibles en total,
 //     sumando el stock de todas las prendas.
